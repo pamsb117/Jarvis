@@ -15,7 +15,7 @@ micrófono ─► "hey Jarvis" (openWakeWord, local)
 
 ## Instalación (en cada PC)
 
-**Necesitas:** [Python 3.10 o superior](https://www.python.org/downloads/) (en Windows marca
+**Necesitas:** [Python 3.12](https://www.python.org/downloads/) (sirve de 3.10 a 3.13; las versiones más nuevas aún no son compatibles con las librerías de voz). En Windows puedes instalarlo con `winget install Python.Python.3.12` o, si usas el instalador web, marca
 *"Add python.exe to PATH"*), [Git](https://git-scm.com/downloads) y un micrófono.
 
 ### 1. Descargar el repo
